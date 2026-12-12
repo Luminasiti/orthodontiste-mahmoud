@@ -3,7 +3,7 @@ import {
   TreatmentDetail,
   CaseStudyItem,
   BlogPost,
-  TestimonialItem,
+  GoogleReview,
   FaqItem,
 } from "@/types/dentipai";
 
@@ -1387,39 +1387,28 @@ export const blogPostsData: BlogPost[] = [
   },
 ];
 
-export const testimonialsData: TestimonialItem[] = [
+// Real reviews from the practice's Google Business Profile (copied verbatim).
+export const googleReviews: GoogleReview[] = [
   {
-    id: "avis-1",
-    title: "Un résultat au-delà de mes espérances avec les aligneurs",
-    feedback:
-      "J'avais une grande appréhension à porter un appareil à 29 ans pour mon travail aux Berges du Lac. Le Dr Mahmoud Qalalwa m'a proposé les aligneurs invisibles : personne ne s'est rendu compte de rien pendant 10 mois ! Le résultat est impeccable, l'accueil au cabinet en face de Mongi Slim est exceptionnel.",
-    name: "Syrine Ben Amor",
-    role: "Patiente Aligneurs Invisibles",
-    avatar: "/sites/dentipai-c7ba31ad/home-v1-8ad5662a/images/67285bf0abc7c8db8fd8b581_testimonial-avatar-1.png",
+    id: "avis-ranim",
+    name: "Ranim D.",
     rating: 5,
-    location: "Les Berges du Lac 2, Tunis",
+    text: "The best doctor 🫶🏻",
+    badgeClass: "bg-[#689f38]",
   },
   {
-    id: "avis-2",
-    title: "Une patience et une douceur remarquable avec mon fils",
-    feedback:
-      "Mon fils de 9 ans avait un décalage important et une peur bleue des dentistes. Dès la première visite, le Dr Qalalwa a su le mettre en confiance avec beaucoup de pédagogie. Son palais a été élargi sans douleur, son sommeil s'est nettement amélioré. Un grand spécialiste formé à Monastir que je recommande les yeux fermés !",
-    name: "Mohamed Khemir",
-    role: "Parent d'un jeune patient (Orthopédie)",
-    avatar: "/sites/dentipai-c7ba31ad/home-v1-8ad5662a/images/67285bf0c46837a608e0f41e_testimonial-avatar-2.png",
+    id: "avis-achref",
+    name: "Achref B.",
     rating: 5,
-    location: "La Marsa, Tunis",
+    text: "Le meilleur",
+    badgeClass: "bg-[#7b1fa2]",
   },
   {
-    id: "avis-3",
-    title: "Précision, hygiène irréprochable et suivi très rigoureux",
-    feedback:
-      "J'ai fait mon traitement par bagues céramiques chez le Dr Qalalwa à Aïn Zaghouan Nord. Le cabinet est ultra-moderne, facile d'accès avec du parking devant l'immeuble Educatec. Les explications sont claires à chaque étape et les facilités de paiement m'ont beaucoup aidée. Merci Docteur pour ce nouveau sourire !",
-    name: "Amel Trabelsi",
-    role: "Patiente Bagues Céramiques",
-    avatar: "/sites/dentipai-c7ba31ad/home-v1-8ad5662a/images/67285bf03bd396c85d802872_testimonial-avatar-3.png",
+    id: "avis-youssef",
+    name: "Youssef R.",
     rating: 5,
-    location: "Aïn Zaghouan Nord, Tunis",
+    text: "",
+    badgeClass: "bg-[#7e57c2]",
   },
 ];
 

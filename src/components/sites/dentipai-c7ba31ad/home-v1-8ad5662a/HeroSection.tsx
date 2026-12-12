@@ -108,7 +108,7 @@ export default function HeroSection() {
                 </p>
                 <div className="relative w-full h-28">
                   <Image
-                    src="/sites/dentipai-c7ba31ad/home-v1-8ad5662a/images/6721b77ed4d96eb89415d625_hero-checkup-image-1.png"
+                    src="/sites/dentipai-c7ba31ad/home-v1-8ad5662a/images/6721b77ed4d96eb89415d625_hero-checkup-image-1.webp"
                     alt="Aligneurs transparents Dr Qalalwa"
                     fill
                     className="object-contain object-bottom"
@@ -140,7 +140,7 @@ export default function HeroSection() {
                 </p>
                 <div className="relative w-full h-28">
                   <Image
-                    src="/sites/dentipai-c7ba31ad/home-v1-8ad5662a/images/6721b77f113be4f1db345036_hero-checkup-image-2.png"
+                    src="/sites/dentipai-c7ba31ad/home-v1-8ad5662a/images/6721b77f113be4f1db345036_hero-checkup-image-2.webp"
                     alt="Appareil dentaire multiattaches"
                     fill
                     className="object-contain object-bottom"

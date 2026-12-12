@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Plus_Jakarta_Sans, Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import WhatsAppButton from "@/components/shared/WhatsAppButton";
+import Analytics from "@/components/shared/Analytics";
 import { clinicInfo } from "@/data/clinicData";
 import { siteUrl } from "@/lib/site";
 
@@ -172,6 +173,7 @@ export default function RootLayout({
       <body className="min-h-full flex flex-col font-plus-jakarta bg-white text-[#070707]">
         {children}
         <WhatsAppButton />
+        <Analytics />
       </body>
     </html>
   );

@@ -19,7 +19,7 @@ export default function ConsultationSection() {
             <div className="lg:col-span-5 xl:col-span-6 flex items-end justify-center lg:justify-start order-2 lg:order-1 self-end w-full">
               <div className="relative w-full max-w-[560px] lg:max-w-none h-[360px] sm:h-[460px] lg:h-[540px] xl:h-[580px]">
                 <Image
-                  src="/sites/dentipai-c7ba31ad/home-v1-8ad5662a/images/67231c51c47b3843f2e23f8a_consultation-image.png"
+                  src="/sites/dentipai-c7ba31ad/home-v1-8ad5662a/images/67231c51c47b3843f2e23f8a_consultation-image.webp"
                   alt="Bilan orthodontique Dr Mahmoud Qalalwa"
                   fill
                   loading="eager"

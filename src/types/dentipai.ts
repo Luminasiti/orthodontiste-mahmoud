@@ -103,15 +103,15 @@ export interface WcuItem {
   alt: string;
 }
 
-export interface TestimonialItem {
+export interface GoogleReview {
   id: string;
-  title: string;
-  feedback: string;
+  /** First name + initial of last name, as shown on the site */
   name: string;
-  role: string;
-  avatar: string;
   rating: number;
-  location?: string;
+  /** Review text as written on Google; empty when the patient left only a rating */
+  text: string;
+  /** Tailwind background class for the initial badge */
+  badgeClass: string;
 }
 
 export interface FaqItem {

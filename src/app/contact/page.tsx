@@ -6,6 +6,7 @@ import Footer from "@/components/sites/dentipai-c7ba31ad/home-v1-8ad5662a/Footer
 import LocationMapSection from "@/components/sites/dentipai-c7ba31ad/home-v1-8ad5662a/LocationMapSection";
 import { clinicInfo } from "@/data/clinicData";
 import Link from "next/link";
+import { trackEvent } from "@/lib/analytics";
 
 export default function ContactPage() {
   const [submitted, setSubmitted] = useState(false);
@@ -19,6 +20,8 @@ export default function ContactPage() {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
+    // Only the treatment type is sent: never the patient's name, phone or message.
+    trackEvent("contact_form_submit", { treatment: formData.treatment });
     // Pre-populate WhatsApp message with form details for seamless conversion in Tunisia
     const encodedText = encodeURIComponent(
       `Bonjour Dr Mahmoud Qalalwa,\nJe souhaite solliciter un rendez-vous :\n- Nom : ${formData.name}\n- Tél : ${formData.phone}\n- Traitement souhaité : ${formData.treatment}\n- Message : ${formData.message}`
