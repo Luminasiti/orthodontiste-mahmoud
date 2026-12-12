@@ -3,6 +3,7 @@ import { Plus_Jakarta_Sans, Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import WhatsAppButton from "@/components/shared/WhatsAppButton";
 import { clinicInfo } from "@/data/clinicData";
+import { siteUrl } from "@/lib/site";
 
 const plusJakartaSans = Plus_Jakarta_Sans({
   variable: "--font-plus-jakarta-sans",
@@ -19,8 +20,6 @@ const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
 });
-
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://orthodontiste-mahmoud.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -71,15 +70,15 @@ export const metadata: Metadata = {
     title: "Dr Mahmoud Qalalwa | Orthodontiste à Tunis - Aïn Zaghouan Nord",
     description:
       "Spécialiste en Orthodontie et Orthopédie Dento-Faciale. Aligneurs invisibles, bagues métalliques et céramiques. En face de l'Hôpital Mongi Slim, Tunis.",
-    url: siteUrl,
+    url: "./",
     siteName: "Cabinet Dr Mahmoud Qalalwa",
     locale: "fr_TN",
     type: "website",
     images: [
       {
         url: "/images/dr-mahmoud-qalalwa-portrait.jpg",
-        width: 1200,
-        height: 630,
+        width: 984,
+        height: 997,
         alt: "Dr Mahmoud Qalalwa - Spécialiste en Orthodontie Tunis",
       },
     ],
@@ -96,12 +95,15 @@ export const metadata: Metadata = {
 const jsonLdData = {
   "@context": "https://schema.org",
   "@type": ["Dentist", "MedicalBusiness", "LocalBusiness"],
-  "@id": "https://cabinet-dr-qalalwa.tn/#dentist",
+  "@id": `${siteUrl}/#dentist`,
   name: "Cabinet Dr Mahmoud Qalalwa - Spécialiste en Orthodontie",
   alternateName: "Dr Mahmoud Qalalwa Orthodontiste Tunis",
   description:
     "Cabinet spécialisé en orthodontie et orthopédie dento-faciale à Aïn Zaghouan Nord, Tunis. Traitement par aligneurs invisibles et appareils multi-attaches pour enfants, adolescents et adultes.",
-  url: "https://cabinet-dr-qalalwa.tn",
+  url: `${siteUrl}/`,
+  image: `${siteUrl}/images/dr-mahmoud-qalalwa-cabinet.jpg`,
+  logo: `${siteUrl}/images/logo.png`,
+  hasMap: clinicInfo.googleMapsDirectionsUrl,
   telephone: clinicInfo.phoneRaw,
   email: clinicInfo.email,
   priceRange: "$$",

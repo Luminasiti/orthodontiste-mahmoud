@@ -44,12 +44,11 @@ export async function generateMetadata({
     openGraph: {
       title: `${item.title} | Dr Mahmoud Qalalwa`,
       description: item.subtitle || item.diagnosis,
+      url: "./",
       type: "article",
       images: [
         {
           url: item.afterImage || item.beforeImage,
-          width: 800,
-          height: 600,
           alt: `Résultat - ${item.title}`,
         },
       ],

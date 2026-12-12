@@ -27,7 +27,7 @@ jobs:
       - name: 🏗️ Build static website
         run: npm run build
         env:
-          NEXT_PUBLIC_SITE_URL: https://orthodontiste-mahmoud.tn
+          NEXT_PUBLIC_SITE_URL: https://orthodontiste-mahmoud.com
 
       - name: 🚀 Sync files to cPanel via FTP
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5

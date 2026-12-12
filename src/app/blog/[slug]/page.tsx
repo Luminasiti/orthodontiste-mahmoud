@@ -38,13 +38,14 @@ export async function generateMetadata({
     openGraph: {
       title: post.title,
       description: post.summary,
+      url: "./",
       type: "article",
       authors: ["Dr Mahmoud Qalalwa"],
       images: [
         {
           url: post.image,
-          width: 1200,
-          height: 675,
+          width: 1376,
+          height: 768,
           alt: post.title,
         },
       ],
