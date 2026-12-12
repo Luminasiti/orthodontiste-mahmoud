@@ -62,10 +62,6 @@ export const metadata: Metadata = {
     address: true,
     email: true,
   },
-  icons: {
-    icon: "/sites/dentipai-c7ba31ad/home-v1-8ad5662a/images/673ab723b32cf03625ba6e53_favicon-32x32.png",
-    apple: "/sites/dentipai-c7ba31ad/home-v1-8ad5662a/images/673ab72a59d1843babc78ab0_webclip-256x256.png",
-  },
   openGraph: {
     title: "Dr Mahmoud Qalalwa | Orthodontiste à Tunis - Aïn Zaghouan Nord",
     description:

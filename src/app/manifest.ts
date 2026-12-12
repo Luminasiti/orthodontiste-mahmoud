@@ -14,13 +14,13 @@ export default function manifest(): MetadataRoute.Manifest {
     theme_color: "#0e63f3",
     icons: [
       {
-        src: "/sites/dentipai-c7ba31ad/home-v1-8ad5662a/images/673ab723b32cf03625ba6e53_favicon-32x32.png",
-        sizes: "32x32",
+        src: "/icon-192.png",
+        sizes: "192x192",
         type: "image/png",
       },
       {
-        src: "/sites/dentipai-c7ba31ad/home-v1-8ad5662a/images/673ab72a59d1843babc78ab0_webclip-256x256.png",
-        sizes: "256x256",
+        src: "/icon-512.png",
+        sizes: "512x512",
         type: "image/png",
       },
     ],
