@@ -5,8 +5,15 @@ import { useEffect } from "react";
 import { trackEvent } from "@/lib/analytics";
 import { gtmId, productionHost } from "@/lib/site";
 
-const gtmSnippet = `if (location.hostname === ${JSON.stringify(productionHost)}) {
-(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer',${JSON.stringify(gtmId)});
+// Google tag snippet as provided by Google Analytics, loaded on the production host only.
+const googleTagSnippet = `if (location.hostname === ${JSON.stringify(productionHost)}) {
+  var s = document.createElement("script");
+  s.async = true;
+  s.src = "https://www.googletagmanager.com/gtm.js?id=" + ${JSON.stringify(gtmId)};
+  document.head.appendChild(s);
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function gtag(){ window.dataLayer.push(arguments); };
+  window.gtag("js", new Date());
 }`;
 
 /** Which event a clicked link should send, or null for ordinary internal navigation. */
@@ -26,7 +33,6 @@ function classifyLink(a: HTMLAnchorElement): string | null {
   } catch {
     return null;
   }
-  if (url.origin !== window.location.origin) return "outbound_click";
   if (/^\/contact\/?$/.test(url.pathname)) return "appointment_cta_click";
   return null;
 }
@@ -60,8 +66,8 @@ export default function Analytics() {
   }, []);
 
   return (
-    <Script id="gtm" strategy="afterInteractive">
-      {gtmSnippet}
+    <Script id="google-tag" strategy="afterInteractive">
+      {googleTagSnippet}
     </Script>
   );
 }

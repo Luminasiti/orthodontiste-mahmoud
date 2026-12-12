@@ -1,14 +1,18 @@
-type DataLayerEvent = Record<string, string | number | undefined> & { event: string };
+type EventParams = Record<string, string | number | undefined>;
 
 declare global {
   interface Window {
-    dataLayer?: DataLayerEvent[];
+    dataLayer?: unknown[];
+    gtag?: (...args: unknown[]) => void;
   }
 }
 
-/** Push a custom event to Google Tag Manager's dataLayer. Never pass personal data. */
-export function trackEvent(event: string, params: Omit<DataLayerEvent, "event"> = {}) {
-  if (typeof window === "undefined") return;
-  window.dataLayer = window.dataLayer || [];
-  window.dataLayer.push({ event, page_path: window.location.pathname, ...params });
+/**
+ * Send an event to Google Analytics through the Google tag.
+ * The tag (and window.gtag) only exists on the production host, so this is a
+ * no-op on previews and in development. Never pass personal data.
+ */
+export function trackEvent(event: string, params: EventParams = {}) {
+  if (typeof window === "undefined" || typeof window.gtag !== "function") return;
+  window.gtag("event", event, params);
 }
