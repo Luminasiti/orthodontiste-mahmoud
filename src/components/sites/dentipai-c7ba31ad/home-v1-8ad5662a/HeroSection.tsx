@@ -1,7 +1,7 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { HeroArrow } from "../shared/icons";
+import { HeroArrow, GoogleIcon } from "../shared/icons";
 import { clinicInfo } from "@/data/clinicData";
 
 export default function HeroSection() {
@@ -62,32 +62,13 @@ export default function HeroSection() {
               </Link>
 
               <div className="flex items-center gap-3 pt-2 sm:pt-0">
-                {/* Overlapping Avatars */}
-                <div className="flex items-center -space-x-3">
-                  <div className="relative w-11 h-11 rounded-full overflow-hidden border-2 border-white shadow-xs">
-                    <Image
-                      src="/sites/dentipai-c7ba31ad/home-v1-8ad5662a/images/6721b77d854bc296cb08f727_satisfied-client-avatar-1.png"
-                      alt="Patient satisfait"
-                      fill
-                      className="object-cover"
-                    />
-                  </div>
-                  <div className="relative w-11 h-11 rounded-full overflow-hidden border-2 border-white shadow-xs">
-                    <Image
-                      src="/sites/dentipai-c7ba31ad/home-v1-8ad5662a/images/6721b77d26059311a03dd6f9_satisfied-client-avatar-2.png"
-                      alt="Patient satisfait"
-                      fill
-                      className="object-cover"
-                    />
-                  </div>
-                  <div className="relative w-11 h-11 rounded-full overflow-hidden border-2 border-white shadow-xs">
-                    <Image
-                      src="/sites/dentipai-c7ba31ad/home-v1-8ad5662a/images/6721b77d5666f763dd59dcf4_satisfied-client-avatar-3.png"
-                      alt="Patient satisfait"
-                      fill
-                      className="object-cover"
-                    />
-                  </div>
+                {/* Google reviews badge */}
+                <div
+                  className="w-11 h-11 rounded-full bg-white border border-gray-200 shadow-xs flex items-center justify-center shrink-0"
+                  role="img"
+                  aria-label="Avis Google"
+                >
+                  <GoogleIcon size={24} aria-hidden="true" />
                 </div>
 
                 <div className="flex flex-col">
